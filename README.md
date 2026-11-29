@@ -58,9 +58,9 @@ Curso Análise e Desenvolvimento de Sistemas e gosto de aprender construindo pro
       <a href="https://isabellyfranklin.github.io/Cake-Shop/">Deploy</a> · <a href="https://github.com/isabellyfranklin/Cake-Shop">Repositório</a>
     </td>
     <td width="50%">
-      <strong>🖥️ Tech Store (Em andamento)</strong><br/>
+      <strong>🖥️ Tech Store</strong><br/>
       React, TypeScript, SCSS, Figma, DummyJSON API<br/>
-      <a href="https://github.com/isabellyfranklin/tech-store">Repositório</a>
+      <a href="https://isabellyfranklin.github.io/tech-store/">Deploy</a> · <a href="https://github.com/isabellyfranklin/tech-store">Repositório</a>
     </td>
   </tr>
   <tr>
