@@ -22,28 +22,26 @@ Curso Análise e Desenvolvimento de Sistemas e gosto de aprender construindo pro
 </p>
 
 <p align="center">
-   <a href="https://isabellyfranklin.github.io/portfolio/" target="_blank">
-          <img src="https://img.shields.io/badge/Portfólio-FFB6C1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
-   </a>
- 
+  <a href="https://isabellyfranklin.github.io/portfolio/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfólio-FFB6C1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfólio"/>
+  </a>
   <a href="https://www.linkedin.com/in/isabelly-franklin-6baa56268/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-
   <a href="mailto:isafranklin883@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
 
 <p align="center">
-    <a href="https://github.com/isabellyfranklin?tab=repositories&sort=stargazers">
-        <img alt="Total de estrelas" title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/isabellyfranklin?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas"/>
-    </a>
-    <a href="https://github.com/isabellyfranklin?tab=followers">
-        <img alt="Seguidores" title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/isabellyfranklin?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"/>
-    </a>
+  <a href="https://github.com/isabellyfranklin?tab=repositories&sort=stargazers">
+    <img alt="Total de estrelas" title="Total de estrelas GitHub"
+      src="https://custom-icon-badges.demolab.com/github/stars/isabellyfranklin?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=Estrelas"/>
+  </a>
+  <a href="https://github.com/isabellyfranklin?tab=followers">
+    <img alt="Seguidores" title="Me siga no GitHub"
+      src="https://custom-icon-badges.demolab.com/github/followers/isabellyfranklin?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"/>
+  </a>
 </p>
 
 <hr/>
@@ -74,10 +72,9 @@ Curso Análise e Desenvolvimento de Sistemas e gosto de aprender construindo pro
       HTML, SCSS, TypeScript<br/>
       <a href="https://isabellyfranklin.github.io/Sistema-medico/">Deploy</a> · <a href="https://github.com/isabellyfranklin/Sistema-medico">Repositório</a>
     </td>
-   
   </tr>
   <tr>
-     <td width="50%">
+    <td width="50%">
       <strong>💄 Loja de Beleza</strong><br/>
       HTML, CSS, JavaScript (e-commerce)<br/>
       <a href="https://isabellyfranklin.github.io/Loja-de-Beleza/">Deploy</a> · <a href="https://github.com/isabellyfranklin/Loja-de-Beleza">Repositório</a>
@@ -93,33 +90,29 @@ Curso Análise e Desenvolvimento de Sistemas e gosto de aprender construindo pro
 <hr/>
 
 <h3 align="center">🛠️ Tecnologias</h3>
+
 <p align="center">
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" width="40px" title="HTML5"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" width="40px" title="CSS3"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" width="40px" title="JavaScript"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sass/sass-original.svg" width="40px" title="Sass"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" width="40px" title="React"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" width="40px" title="TypeScript"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" width="40px" title="Node.js"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg" width="40px" title="PHP"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="40px" title="MySQL"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="40px" title="Git"/>
-    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" width="40px" title="Figma"/>
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=vscode,html,css,js,ts,react,nodejs,php,mysql,sass,vite,git,github,figma&perline=7" />
+  </a>
 </p>
 
 <hr/>
 
 <h3 align="center">📊 Estatísticas</h3>
+
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=isabellyfranklin&theme=tokyonight&hide_border=true" height="180"/>
 </p>
 
 <hr/>
 
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isabellyfranklin/isabellyfranklin/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isabellyfranklin/isabellyfranklin/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/isabellyfranklin/isabellyfranklin/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
+<p align="center">
+  <picture data-importer="pacman">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/isabellyfranklin/isabellyfranklin/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/isabellyfranklin/isabellyfranklin/pacman-output/pacman-contribution-graph.svg?game=pacman">
+    <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/isabellyfranklin/isabellyfranklin/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  </picture>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=132&color=FFB6C1&fontAlignY=42&fontColor=FFB6C1&animation=scaleIn&fontAlign=51&textBg=false&descAlign=62&descAlignY=36&section=footer" width="100%"/>
